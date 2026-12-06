@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <title>Peritus Business Solutions | Virtual CFO &amp; Accounting</title>
+    <meta name="description" content="Virtual CFO, multi-currency accounting, process consultancy, and Indian statutory GST &amp; ROC governance across 5 countries since 2014." />
+    <meta property="og:site_name" content="Peritus Business Solutions" />
+    <meta property="og:title" content="Peritus Business Solutions | Virtual CFO &amp; Accounting" />
+    <meta property="og:description" content="Virtual CFO, multi-currency accounting, process consultancy, and Indian statutory GST &amp; ROC governance across 5 countries since 2014." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/peritus-logo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Peritus Business Solutions | Virtual CFO &amp; Accounting" />
+    <meta name="twitter:description" content="Virtual CFO, multi-currency accounting, process consultancy, and Indian statutory GST &amp; ROC governance across 5 countries since 2014." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate icon" type="image/png" href="/peritus-logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": ["Organization", "ProfessionalService"],
+        "name": "Peritus Business Solutions",
+        "description": "Virtual CFO, multi-currency accounting, business process consultancy, and Indian statutory GST & ROC governance serving clients across 5 countries since 2014.",
+        "foundingDate": "2014",
+        "email": "aviksinghvi09@gmail.com",
+        "telephone": "+91-95101-11608",
+        "areaServed": ["IN", "US", "BE", "AE", "ZA"],
+        "knowsAbout": ["Virtual CFO", "Corporate Accounting", "Business Process Consultancy", "GST Compliance", "MCA ROC Filings"]
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('peritus-theme');
+          var theme = saved === 'midnight' ? 'midnight' : 'light';
+          var root = document.documentElement;
+          var bg = theme === 'midnight' ? '#142536' : '#FFFFFF';
+          var fg = theme === 'midnight' ? '#FFFFFF' : '#142536';
+          root.setAttribute('data-theme', theme);
+          root.style.backgroundColor = bg;
+          root.style.color = fg;
+          root.style.colorScheme = theme === 'midnight' ? 'dark' : 'light';
+          if (theme === 'midnight') {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+          var metaTheme = document.querySelector('meta[name="theme-color"]');
+          if (metaTheme) metaTheme.setAttribute('content', bg);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      (function () {
+        var isUnbuiltRoot = !!document.querySelector('script[src*="/src/main.tsx"]');
+        if (!isUnbuiltRoot) return;
+
+        function isViteDevRuntime() {
+          return !!document.querySelector('script[src*="@vite/client"]');
+        }
+
+        function activateFallback() {
+          if (isViteDevRuntime()) return;
+          var root = document.getElementById('root');
+          if (root && root.children.length > 0) return;
+
+          var probe = document.createElement('script');
+          probe.src = './dist/dist-ready.js';
+          probe.onload = function () {
+            if (!isViteDevRuntime()) {
+              window.location.replace('./dist/index.html');
+            }
+          };
+          probe.onerror = function () {
+            if (!root || root.children.length > 0) return;
+            root.innerHTML =
+              '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;background:#F8FAFC;font-family:Manrope,system-ui,sans-serif;padding:24px;color:#142536;">' +
+              '<div style="max-width:560px;width:100%;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:32px;box-shadow:0 10px 25px rgba(20,37,54,0.06);">' +
+              '<div style="font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#4F46E5;margin-bottom:8px;">Peritus Business Solutions</div>' +
+              '<h1 style="font-size:22px;font-weight:600;margin:0 0 12px 0;color:#142536;">Run Build to Launch Application</h1>' +
+              '<p style="font-size:14px;line-height:1.6;color:#475569;margin:0 0 16px 0;">Browsers cannot execute uncompiled TypeScript modules (<code>/src/main.tsx</code>) directly.</p>' +
+              '<div style="background:#F1F5F9;border-radius:8px;padding:14px 16px;font-size:13px;line-height:1.6;color:#1E293B;margin-bottom:16px;">' +
+              '<div><strong>1. Build:</strong> Run <code>npm run build</code></div>' +
+              '<div style="margin-top:6px;"><strong>2. Start Full-Stack Server:</strong> Run <code>npm start</code></div>' +
+              '</div>' +
+              '<div style="font-size:12px;color:#64748B;">Contact: aviksinghvi09@gmail.com &middot; +91 95101 11608</div>' +
+              '</div></div>';
+          };
+          document.body.appendChild(probe);
+        }
+
+        if (window.location.protocol === 'file:') {
+          activateFallback();
+        } else if (!isViteDevRuntime()) {
+          window.setTimeout(activateFallback, 4500);
+        }
+      })();
+    </script>
+  </body>
+</html>

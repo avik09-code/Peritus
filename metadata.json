@@ -1,0 +1,8 @@
+{
+  "name": "Website P",
+  "description": "A premium, cinematic reconstruction of the Peritus Business Solutions website featuring sophisticated UI, 3D elements, and modern interactive storytelling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
